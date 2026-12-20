@@ -3,7 +3,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-preprint-b31b1b.svg)](https://arxiv.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-Exact floating-point-free algebraic solver over $\mathbb{Q}(\sqrt{5})$ and complete datasets for **"Anomalous persistence of diatonic scales on the Penrose tiling"** by **Yusuke Imai** (*The University of Tokyo*).
+Exact floating-point-free algebraic solver over $\mathbb{Q}(\sqrt{5})$ and complete datasets for **"Anomalous persistence of diatonic scales on the Penrose tiling"** by **Yusuke Imai** (*Aarhus University*).
 
 ## Overview
 
