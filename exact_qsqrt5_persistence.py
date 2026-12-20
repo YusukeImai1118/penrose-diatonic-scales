@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Exact algebraic Q(sqrt(5)) continuum persistence solver for musical scales on the P3 Penrose tiling.
-Author: Yusuke Imai (The University of Tokyo)
+Author: Yusuke Imai (Aarhus University)
 
 Every acceptance window W_0, W_1, W_2, W_3 of the P3 Penrose rhombus tiling is bounded by the same
 five edge normals e_k^perp = (cos(4*pi*k/5), sin(4*pi*k/5)) (k = 0..4), with exact inner products
