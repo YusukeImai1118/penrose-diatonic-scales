@@ -1,0 +1,3 @@
+Exact rational seed: x=39397/80000, y=(-10444919/10000000) sin(36 degrees). Starting layer=0.
+All 486 vertices and 485 pitch increments verified exactly in Q(sqrt(5)).
+Numerical chamber inradius (LP): 0.00214593065.

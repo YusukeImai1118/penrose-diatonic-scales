@@ -1,0 +1,1 @@
+All seven tritone rotations reach at least 36 steps on (1,1,6,11,11).

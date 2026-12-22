@@ -1,0 +1,6 @@
+2036/2036 ordered scale maxima match; top seven: 485..479; next 29.
+139/139 eligible assignment maxima match, all satisfy pitch-residue criterion.
+65/65 non-tritone necklace statistics AND listed best representatives match; no cap hits.
+Stepwise threshold: 1 selective, 2 partial, 3 constant only, 12 multiple, 50 none.
+Heptatonic threshold: six non-tritone all-mode orbits; seven with tritone included.
+All seven tritone rotations reach at least 36 steps on (1,1,6,11,11).
