@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-Exact algebraic Q(sqrt(5)) continuum persistence solver, certified rational witness verifier,
-and canonical lattice-grid mean estimator for musical scales on the P3 Penrose tiling.
+Exact Q(sqrt(5)) persistence solver, rational witness verifier,
+and uniform Cartesian grid mean estimator for musical scales on the P3 Penrose tiling.
 
 Author: Yusuke Imai (Department of Electrical and Computer Engineering, Aarhus University)
 
-Every acceptance window W_0, W_1, W_2, W_3 of the P3 Penrose rhombus tiling is bounded by the same
-five edge normals e_k^perp = (cos(4*pi*k/5), sin(4*pi*k/5)) (k = 0..4), with exact inner products
+Each acceptance window W_0, W_1, W_2, W_3 of the P3 Penrose rhombus tiling is bounded by the
+five edge normals e_k^perp = (cos(4*pi*k/5), sin(4*pi*k/5)) (k = 0..4), with inner products
 and window apothems in (1/4) Z[sqrt(5)]. By Helly's theorem for open convex sets in R^2, the set
-of real starting seeds x_0 in W_{S_0} realizing any trajectory is a non-empty open convex decagon
-    L_k < x_0 . e_k^perp < U_k   (k = 0..4)
-if and only if every pair and triple of half-planes has non-empty intersection, decided strictly
-with exact integer arithmetic over Z[sqrt(5)] (zero floating-point operations, zero grid error).
+of starting seeds x_0 in W_{S_0} realizing any trajectory is a non-empty open convex polygon with
+at most ten sides,
+    L_k < x_0 . e_k^perp < U_k   (k = 0..4),
+if and only if every pair and triple of half-planes has non-empty intersection, tested using
+exact integer arithmetic over Z[sqrt(5)].
 """
 
 import csv
